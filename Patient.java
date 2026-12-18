@@ -1,13 +1,13 @@
 // 680610766 Paniti Lertvijitsub
 
 public class Patient {
-    private int id;        // patient's ID
-    private String name;   // patient's full name
-    private int birthYear; // patient's year of birth (CE)
-    private double height; // patient's height in centimeters
-    private double weight; // patient's weight in kilograms
-    private String bloodGroup; // patient's blood group (A, B, AB, O with optional +/-)
-    private String phoneNumber;
+    private int id;                // patient's ID
+    private String name;           // patient's full name
+    private int birthYear;         // patient's year of birth (CE)
+    private double height;         // patient's height in centimeters
+    private double weight;         // patient's weight in kilograms
+    private String bloodGroup;     // patient's blood group (A, B, AB, O with optional +/-)
+    private String phoneNumber;    // patient's phone number (digits and dashes)
 
     public Patient(int id, String name, int birthYear, double height, double weight) {
         this.id = id;
@@ -56,7 +56,7 @@ public class Patient {
 
     public double getBMI() {
         double heightInMeters = height / 100.0;
-        return weight / (heightInMeters * heightInMeters);
+        return weight / (heightInMeters * heightInMeters); // return value BMI 
     }
 
     public String getDetails(int currentYear) {
